@@ -1,0 +1,13 @@
+Where the list of delivery areas comes from
+===========================================
+
+The divisions, districts, thanas, areas and post codes offered at checkout were put together from:
+
+- Bangladesh GeoCode by Nuhil Mehdy (MIT licence)
+  https://github.com/nuhil/bangladesh-geocode
+- Bangladesh Bureau of Statistics names, published by UN OCHA on the Humanitarian Data Exchange
+  (CC BY 3.0 IGO) https://data.humdata.org/dataset/cod-ab-bgd
+- GeoNames post codes for Bangladesh (CC BY 4.0) https://www.geonames.org/
+
+Changes: post offices were moved to the thana they are in, short or misspelt names were completed,
+and the thanas of the metropolitan police and well-known areas of Dhaka and Chattogram were added.
